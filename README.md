@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**Krwoold/krwoold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Kristina!
+Welcome to my GitHub profile! I’m a [Athletics Marketing GA] at [SIUE].
+This semester I’m working for the Athletics Department, helping with social media, in-game promotions, and fan engagement. 
+## What I’m learning this term
+- Research methods and reproducible workflows
+- Different promtional tactics
+## Find me
+- Email: [krwoold@siue.edu]
+## Current tools
+- **Languages:** English 
+- **Tools:** Photoshop, Lightroom Classic, Instagram 
